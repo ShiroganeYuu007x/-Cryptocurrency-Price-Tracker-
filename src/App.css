@@ -1,0 +1,222 @@
+/* Restore to Vite + React starter colors and simple layout */
+:root {
+  --bg: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #6366f1;
+  --btc: #f59e0b;
+  --card-bg: linear-gradient(180deg, #fff, #fbfbff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em rgba(100, 108, 255, 0.66));
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em rgba(97, 218, 255, 0.66));
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo { animation: logo-spin infinite 20s linear; }
+}
+
+.App {
+  display: block;
+  max-width: 1100px;
+  margin: 18px auto;
+  padding: 16px;
+}
+
+.card {
+  padding: 2rem;
+  border-radius: 8px;
+  margin-top: 2rem;
+  background: #ffffff;
+  border: 1px solid #eef2ff;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.card {
+  background: white;
+  border: 1px solid #eef2ff;
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 6px 20px rgba(15,23,42,0.04);
+}
+
+.card {
+  box-shadow: 0 12px 30px rgba(2,6,23,0.12);
+  border: none;
+}
+
+.card h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.15rem;
+}
+
+.read-the-docs {
+  color: var(--muted);
+  margin-top: 1rem;
+}
+
+/* Tracker-specific styles */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.update-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.update-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.last-update {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.crypto-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.price-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-left: 6px;
+}
+
+.price {
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.amount {
+  font-weight: 700;
+  margin-left: 8px;
+  color: var(--text);
+}
+
+.error {
+  color: #b91c1c;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.chart-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.sparkline {
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(99,102,241,0.03), rgba(99,102,241,0.01));
+  padding: 6px;
+}
+
+.sparkline { background: rgba(0,0,0,0.03); border-radius:8px }
+
+.history {
+  margin-top: 22px;
+}
+
+.history h3 {
+  margin-bottom: 8px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 1px solid #eef2ff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.history-table thead {
+  background: #f8fafc;
+}
+
+.history-table th,
+.history-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.history-table th { font-weight: 700; color: #0b1220 }
+.history-table td { color: #0f172a }
+
+.history-table tr:last-child td {
+  border-bottom: none;
+}
+
+.attribution {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Heavy visual enhancements: larger typography, bolder cards, colored pct changes */
+.big-price { display:flex; flex-direction:column; align-items:flex-start; gap:6px }
+.big-amount { font-size: 1.6rem; font-weight: 800; color: #0b1220 }
+.big-pct { font-size: 0.95rem; font-weight: 700; padding: 4px 8px; border-radius: 999px }
+.big-pct.up { background: rgba(16,185,129,0.12); color: #10b981 }
+.big-pct.down { background: rgba(239,68,68,0.12); color: #ef4444 }
+
+.pct-up { fill: #10b981 }
+.pct-down { fill: #ef4444 }
